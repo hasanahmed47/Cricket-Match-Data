@@ -1,0 +1,90 @@
+ body {
+      font-family: "Poppins", sans-serif;
+      padding: 40px;
+      margin: 0;
+      background-image: url(ground-picture.jpg);
+      background-repeat: no-repeat;
+      background-size: cover;
+ }
+  h1 {
+    text-align: center;
+    color: #d3d5f1;
+    margin-bottom: 30px;
+    font-size: 2.2rem;
+  }
+
+  #matches {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    max-width: 1200px;
+    margin: auto;
+  }
+
+  .match {
+    background: #fff;
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    border: 1px solid #e0e0e0;
+  }
+
+
+  .match:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.12);
+  }
+
+  .match h2 {
+    color: #397ec4;
+    font-size: 1.3rem;
+    margin-bottom: 10px;
+  }
+
+  .match p {
+    margin: 6px 0;
+    color: #333;
+    line-height: 1.5;
+  }
+
+  .match p b {
+    color: #1a237e;
+  }
+
+  .teams {
+    background: #1976d2;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 10px;
+    text-align: center;
+    font-weight: 600;
+    margin-top: 10px;
+  }
+
+  @media (max-width: 600px) {
+    body {
+      padding: 20px;
+    }
+    h1 {
+      font-size: 1.6rem;
+    }
+  }
+
+  #search {
+  width: 90%;
+  max-width: 400px;
+  display: block;
+  margin: 20px auto;
+  padding: 12px 15px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+#search:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.4);
+}
